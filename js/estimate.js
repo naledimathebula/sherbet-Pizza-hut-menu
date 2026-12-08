@@ -11,7 +11,7 @@ const BUSY_EXTRA_MINUTES = 10;
 const SERVE_MINUTES = 3;
 const RANGE_MINUTES = 5; // we show a range such as 20-25 min, because no kitchen is exact
 
-// Rush hours in South African time: 12:00-14:00 and 18:00-20:30
+// South African Rush hour time: 12:00-14:00 and 18:00-20:30
 function isKitchenBusy(hour) {
   return (hour >= 12 && hour < 14) || (hour >= 18 && hour < 20.5);
 }

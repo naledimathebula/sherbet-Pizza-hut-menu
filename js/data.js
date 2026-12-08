@@ -1,7 +1,5 @@
 // All menu content lives here as plain JSON-style data. To add a dish, copy one line and edit it.
-// price = rands (a number). veg = true for vegetarian dishes.
-// image is optional: add  image: "images/my-photo.jpg"  to use your own photo.
-// Without it, the category illustration from the images folder is used.
+// price = rands (a number). veg = true for vegetarian dishes.//
 
 const MENU = [
   { id: "pizzas", name: "Pizzas", items: [
