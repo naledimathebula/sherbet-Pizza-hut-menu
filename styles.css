@@ -1,0 +1,34 @@
+
+:root {
+  /* Light mode (default). */
+  --accent: #d7261e;      
+  --bg: #ffffff;
+  --ink: #1d1a19;
+  --muted: #6b6360;
+  --surface: #f7f4f2;
+  --line: #e4dedb;
+  --green: #1f7a3a;       /* vegetarian */
+  --green-bg: #e8f5ec;
+  --nonveg: #d7261e;      /* non-vegetarian hover */
+  --nonveg-bg: #fdecea;
+  --on-accent: #ffffff;   
+  --on-green: #ffffff;    
+  --header-h: 180px;      
+}
+
+/* Dark mode. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --accent: #ff4b3e;
+  --on-accent: #1a0907;
+  --on-green: #08170d;
+  --bg: #141211;
+  --ink: #f4eeec;
+  --muted: #a9a09c;
+  --surface: #211d1c;
+  --line: #38322f;
+  --green: #3ddc84;
+  --green-bg: #12301f;
+  --nonveg: #ff5a4d;
+  --nonveg-bg: #3a1714;
+}
