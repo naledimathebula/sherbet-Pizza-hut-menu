@@ -23,9 +23,9 @@
         </div>
 
         <div class="brand-actions">
-          <!-- Switches between light mode and dark mode -->
+          
           <button id="themeToggle" class="theme-toggle" aria-pressed="false">Dark mode</button>
-          <!-- <details> gives us a click-to-open panel with no JavaScript -->
+          
           <details class="hours">
             <summary><span id="openBadge" class="badge"></span> Hours</summary>
             <ul id="hoursList" class="hours-list"></ul>
@@ -50,10 +50,10 @@
     <div id="dealOfDay" class="deal"></div>
     <div id="menu"></div>
     <div id="emptyMessage" class="empty" hidden></div>
-    <p class="footnote">Prices include VAT. Menu and prices are made up for a design exercise.</p>
+    <p class="footnote">Prices include VAT. Menu and prices are made up by Genius.</p>
   </main>
 
-  <!-- Order bar and order dialog -->
+  <!-- Order bar -->
   <div id="orderBar" class="order-bar" hidden>
     <span id="orderSummary"></span>
     <button id="openOrder">View order</button>
@@ -79,7 +79,6 @@
     <button id="clearOrder" class="secondary">Clear order</button>
   </aside>
 
-  <!-- Scripts load in this order. Each file only uses things from files above it. -->
   <script src="js/data.js"></script>
   <script src="js/hours.js"></script>
   <script src="js/estimate.js"></script>

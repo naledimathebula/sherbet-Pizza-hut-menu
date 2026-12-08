@@ -144,7 +144,7 @@ button { cursor: pointer; }
 .note { color: var(--muted); font-size: 0.85rem; }
 .secondary { width: 100%; padding: 10px; border: 1.5px solid var(--line); border-radius: 10px; background: none; font-weight: 600; }
 
-/* ---------- 6. Bigger screens: two columns of items ---------- */
+/* ---Desktop screens */
 @media (min-width: 720px) {
   .drawer { left: auto; top: 0; width: 400px; max-height: none; border-radius: 0; transform: translateX(100%); }
   .drawer.open { transform: translateX(0); }
@@ -153,4 +153,7 @@ button { cursor: pointer; }
   .tabs { justify-content: center; }
 }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
-@media (prefers-reduced-motion: reduce) { .drawer, .item { transition: none; } .item:hover,  }
+@media (prefers-reduced-motion: reduce) { .drawer, .item { transition: none; } 
+
+.item:hover, 
+ }
