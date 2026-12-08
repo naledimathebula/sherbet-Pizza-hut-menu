@@ -67,7 +67,7 @@ button { cursor: pointer; }
 .hours-list li.today { font-weight: 700; color: var(--accent); }
 
 
-/* Search + vegetarian filter */
+/* vegetarian filter */
 .tools { display: flex; gap: 8px; }
 .search { position: relative; flex: 1; }
 .search input { width: 100%; padding: 10px 36px 10px 12px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--surface); }
@@ -75,5 +75,11 @@ button { cursor: pointer; }
 .veg-toggle { padding: 0 12px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--surface); }
 .veg-toggle[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: var(--on-green); }
 
+
+/* Category tabs  */
+.tabs { display: flex; gap: 6px; overflow-x: auto; padding-top: 8px; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tabs a { flex: none; padding: 7px 16px; border-radius: 99px; background: var(--surface); color: var(--ink); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+.tabs a.active { background: var(--accent); color: var(--on-accent); }
 
 
