@@ -102,3 +102,20 @@ button { cursor: pointer; }
 .info { flex: 1; min-width: 0; }
 .item h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; font-size: 1.05rem; }
 .item p { margin: 4px 0 0; color: var(--muted); font-size: 0.9rem; }
+
+
+/* Each card picks a "tone" colour: green for vegetarian, red for non-vegetarian */
+.item.veg { --tone: var(--green); --tone-bg: var(--green-bg); }
+.item.nonveg { --tone: var(--nonveg); --tone-bg: var(--nonveg-bg); }
+
+/* Highlight on hover, AND when the card is in the middle of the screen while you are scrolling (.in-focus, set by JavaScript).
+   Both use the card's tone colour: green for vegetarian, red for non-vegetarian. */
+.item:hover, .item.in-focus { border-color: var(--tone); background: var(--tone-bg); transform: translateY(-3px) scale(1.025); box-shadow: 0 10px 26px -10px var(--tone); }
+.item:hover .price, .item.in-focus .price { color: var(--tone); }
+.thumb { transition: transform .3s ease; }
+.item:hover .thumb, .item.in-focus .thumb { transform: scale(1.12) rotate(-4deg); }
+.veg-tag { padding: 1px 7px; border-radius: 99px; background: var(--green); color: var(--on-green); font-size: 0.7rem; font-weight: 600; }
+.buy { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; flex: none; }
+.price { font-weight: 800; }
+.add { padding: 6px 14px; border: 1.5px solid var(--accent); border-radius: 8px; background: none; color: var(--accent); font-weight: 600; }
+.add:hover { background: var(--accent); color: var(--on-accent); }
