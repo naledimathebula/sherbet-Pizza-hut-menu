@@ -4,8 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pizza Hut Menu</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    
+  <!-- STICKY HEADER: with wordmark, tagline, trading hours, search, filter, category tabs -->
+  <header class="site-header" id="siteHeader">
+    <div class="wrap">
+
+      <div class="brand-row">
+        <div class="wordmark">
+          <!--SVGs instead of images/assets-->
+          <svg class="roof" viewBox="0 0 72 46" aria-hidden="true">
+            <path d="M2 30C14 6 58 6 70 30C56 18 16 18 2 30Z" fill="currentColor"/>
+          </svg>
+          <span class="wordmark-text">Pizza Hut</span>
+        </div>
+
+        <div class="brand-actions">
+          <!--  light mode and dark mode for inclusive design -->
+          <button id="themeToggle" class="theme-toggle" aria-pressed="false">Dark mode</button>
+          <details class="hours">
+            <summary><span id="openBadge" class="badge"></span> Hours</summary>
+            <ul id="hoursList" class="hours-list"></ul>
+          </details>
+        </div>
+      </div>
+
+      <p class="tagline">Fresh from the oven, straight to your table.</p>
+
     
 </body>
 </html>
