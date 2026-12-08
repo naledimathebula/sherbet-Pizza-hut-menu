@@ -1,20 +1,21 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-ZA">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pizza Hut Menu</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <!-- Makes the page scale properly on phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pizza Hut South Africa-Table Menu</title>
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    
-  <!-- STICKY HEADER: with wordmark, tagline, trading hours, search, filter, category tabs -->
+
+  <!-- STICKY HEADER-->
   <header class="site-header" id="siteHeader">
     <div class="wrap">
 
       <div class="brand-row">
         <div class="wordmark">
-          <!--SVGs instead of images/assets-->
+          
           <svg class="roof" viewBox="0 0 72 46" aria-hidden="true">
             <path d="M2 30C14 6 58 6 70 30C56 18 16 18 2 30Z" fill="currentColor"/>
           </svg>
@@ -22,37 +23,37 @@
         </div>
 
         <div class="brand-actions">
-          <!--  light mode and dark mode for inclusive design -->
+          <!-- Switches between light mode and dark mode -->
           <button id="themeToggle" class="theme-toggle" aria-pressed="false">Dark mode</button>
+          <!-- <details> gives us a click-to-open panel with no JavaScript -->
           <details class="hours">
             <summary><span id="openBadge" class="badge"></span> Hours</summary>
             <ul id="hoursList" class="hours-list"></ul>
           </details>
         </div>
       </div>
-
-      <p class="tagline">Fresh from the oven, straight to your table.Or your Hut</p>
+      <p class="tagline">Fresh from the oven, straight to your table,from our HUT to yours!</p>
 
       <div class="tools">
-      <div class="Search">
-     <input id="searchInput" type="search" placeholder="Search the menu" aria-label="Search the menu" autocomplete="off">
-     <button id="clearSearch" class="clear" aria-label="Clear search" hidden>&times;</button>
+        <div class="search">
+          <input id="searchInput" type="search" placeholder="Search the menu" aria-label="Search the menu" autocomplete="off">
+          <button id="clearSearch" class="clear" aria-label="Clear search" hidden>&times;</button>
+        </div>
+        <button id="vegToggle" class="veg-toggle" aria-pressed="false">Vegetarian</button>
       </div>
-      <button id="VegToggle" class="veg-toggle" aria-pressed="false">Vegetarian</button>
-      </div>
-         <nav id="tabs" class="tabs" aria-label="Menu categories"></nav>
+
+      <nav id="tabs" class="tabs" aria-label="Menu categories"></nav>
     </div>
   </header>
-
 
   <main class="wrap">
     <div id="dealOfDay" class="deal"></div>
     <div id="menu"></div>
     <div id="emptyMessage" class="empty" hidden></div>
-    <p class="footnote">Prices include VAT. Menu and prices are made up by Genius.</p>
+    <p class="footnote">Prices include VAT. Menu and prices are made up for a design exercise.</p>
   </main>
 
-  <!-- Order bar with view order button -->
+  <!-- Order bar and order dialog -->
   <div id="orderBar" class="order-bar" hidden>
     <span id="orderSummary"></span>
     <button id="openOrder">View order</button>
@@ -60,7 +61,7 @@
   <div id="overlay" class="overlay" hidden></div>
   <aside id="orderDrawer" class="drawer" aria-hidden="true" aria-label="Table order summary">
     <div class="drawer-head">
-        <h2>Table order</h2>
+      <h2>Table order</h2>
       <button id="closeOrder" class="close" aria-label="Close order">&times;</button>
     </div>
     <label class="table-no">Table number
@@ -78,9 +79,12 @@
     <button id="clearOrder" class="secondary">Clear order</button>
   </aside>
 
-   <script src="script.js"></script>
-
-
-    
+  <!-- Scripts load in this order. Each file only uses things from files above it. -->
+  <script src="js/data.js"></script>
+  <script src="js/hours.js"></script>
+  <script src="js/estimate.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/order.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
