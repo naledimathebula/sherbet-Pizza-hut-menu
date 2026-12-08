@@ -93,3 +93,12 @@ button { cursor: pointer; }
 .category h2 { margin: 0 0 10px; font-size: 1.5rem; }
 .items { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
 
+/* Menu item cards */
+.item { display: flex; align-items: center; gap: 12px; padding: 12px; border: 1.5px solid var(--line); border-radius: 12px; background: var(--bg);
+  opacity: 0; transform: translateY(24px);   /* start hidden and slightly low; .revealed fades them in as you scroll */
+  transition: opacity .4s ease, transform .3s ease, border-color .2s, background-color .2s, box-shadow .2s; }
+.item.revealed { opacity: 1; transform: none; }
+.thumb { flex: none; width: 64px; height: 64px; border-radius: 12px; object-fit: cover; }
+.info { flex: 1; min-width: 0; }
+.item h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; font-size: 1.05rem; }
+.item p { margin: 4px 0 0; color: var(--muted); font-size: 0.9rem; }
