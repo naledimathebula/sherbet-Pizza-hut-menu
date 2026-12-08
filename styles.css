@@ -104,7 +104,7 @@ button { cursor: pointer; }
 .item p { margin: 4px 0 0; color: var(--muted); font-size: 0.9rem; }
 
 
-/* Each card picks a "tone" colour: green for vegetarian, red for non-vegetarian */
+/* card colour: green for vegetarian, red for non-vegetarian */
 .item.veg { --tone: var(--green); --tone-bg: var(--green-bg); }
 .item.nonveg { --tone: var(--nonveg); --tone-bg: var(--nonveg-bg); }
 
@@ -119,3 +119,11 @@ button { cursor: pointer; }
 .price { font-weight: 800; }
 .add { padding: 6px 14px; border: 1.5px solid var(--accent); border-radius: 8px; background: none; color: var(--accent); font-weight: 600; }
 .add:hover { background: var(--accent); color: var(--on-accent); }
+
+
+/* Nothing-found message */
+.empty { padding: 48px 16px; text-align: center; color: var(--muted); }
+.empty strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 1.15rem; }
+.empty button { margin-top: 12px; padding: 8px 16px; border: 1.5px solid var(--accent); border-radius: 8px; background: none; color: var(--accent); font-weight: 600; }
+.footnote { padding: 24px 0 110px; color: var(--muted); font-size: 0.8rem; }
+
